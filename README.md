@@ -266,6 +266,7 @@ another section.
 - [pymux](https://github.com/jonathanslenders/pymux) - tmux clone in pure Python (to enable truecolor run pymux with `--truecolor` option)
 - [screen](https://git.savannah.gnu.org/cgit/screen.git/) - has support in 'master' branch, need to be enabled (see 'truecolor' option)
 - [tmux](https://tmux.github.io/) - starting from version 2.2 (support since [427b820...](https://github.com/tmux/tmux/commit/427b8204268af5548d09b830e101c59daa095df9))
+- [twin](https://github.com/cosmos72/twin) - starting from version 1.0.0
 
 ### Re-players
 
